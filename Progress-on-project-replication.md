@@ -1,3 +1,9 @@
+# September 16, 2022 | Tristan, JB meeting
+
+## Discussion
+
+We were able to fix the issues I was having with the quality control bugs. No major updates on this call, I am working on getting the top radiomic features extracted from PyRadiomics.
+
 # September 7, 2022 | LivingPark meeting
 
 ## Discussion
