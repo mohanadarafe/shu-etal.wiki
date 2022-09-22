@@ -1,3 +1,23 @@
+# September 21, 2022 | LivingPark meeting
+
+## Discussion
+
+I have now implemented a script that runs the mRMR algorithm and extract the top 7 features. After observing the data, I noticed that the values are very large and that there is no discussion on how the features are normalized. This raised a couple questions:
+
+- How does mRMR work?
+- Does mRMRe library normalize data? If so, can we extract that data?
+
+Additionally, we discussed the fact that we can't replicate the cohort exactly. I will have to look at archived data and see if it contains data that the paper may have used that is not accessible to us.
+
+As for the ML stack, there is no discussion on cross-validation, therefore, we'd like to introduce the following variation:
+
+- On each training fold, we perform mRMR to compute top features, normalize the top features and pass them to the SVM.
+
+## Goals for next week
+1. Check PPMI if there is archived UPDRS III data file.
+2. Read about mRMR and understand how the algorithm works.
+3. Read about how we can normalize the data.
+
 # September 16, 2022 | Tristan, JB meeting
 
 ## Discussion
