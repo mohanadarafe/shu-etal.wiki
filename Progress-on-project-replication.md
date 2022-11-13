@@ -42,3 +42,18 @@ Finally, I worked on some mini bugs and improvements for livingpark-utils. Those
 1. Create a cohort with ON/OFF pairs
 2. Download and play with mRMEe library
 3. Fix bug in QC
+
+# November 12, 2022 | Update
+
+A lot to update compared to last journal entry!
+
+## Things I got done:
+1. QC completed
+2. Successfully mapped 5 out of 7 features in the original study using PyRadiomics
+3. Analysis on archived data
+
+## Goals for next week
+1. Book meeting with JB to verify doubtful list of MRI's
+2. Implement normalization of data based on scanner (Paris paper)
+3. Get results of SVM linear kernel
+4. List 2 methods to vary per step and present them to Tristan & JB
