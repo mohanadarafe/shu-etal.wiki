@@ -57,3 +57,21 @@ A lot to update compared to last journal entry!
 2. Implement normalization of data based on scanner (Paris paper)
 3. Get results of SVM linear kernel
 4. List 2 methods to vary per step and present them to Tristan & JB
+
+# November 16, 2022 | LivingPark Hackathon
+
+In the Hackathon, we discussed the analysis of archived data and normalization per scanner progress.
+
+### Archived data
+After looking at the data, I realized that it is not "deleted" data, instead, it's simply older versions of data files based on data inside the PPMI database. The current study files include more visits and more metadata. Therefore, the hypothesis that shu-etal used archived data is **false**. It's important that I share these results in the paper to show what we tried.
+
+### Normalization
+Normalization per scanner was successfully implemented. However, I saw an issue with the number of scanners we have in the cohort. Since normalization is based on the number of patients using the same scanner X, it can happen that a cohort contains only one patient using scanner X. Therefore, performing normalization for the patient does not work. 
+
+JB recommended to build a cohort by selecting patients from the most common to least common scanner found. After trying this, my observations show that:
+
+- When making a mistake on purpose (combining patients with ON & OFF medication status), we still need at least **6 different scanners** to build a cohort. It is not possible to build a cohort from a single scanner.
+
+## Goals for next week
+- List 2 methods to vary per step and present them to Tristan & JB
+
